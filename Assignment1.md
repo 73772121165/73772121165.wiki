@@ -67,6 +67,6 @@ e. Area of Interest:
 ![VirtualBox_73772121165_06_12_2023_00_01_13](https://github.com/73772121165/73772121165/assets/152892974/1f6078f8-5476-4a05-a56f-bdf7d3491eb7)
 
 ## 4)Deploy the same app in Github Pages
-![VirtualBox_73772121165_07_12_2023_02_10_40](https://github.com/73772121165/73772121165/assets/152892974/27977ee5-5297-4540-ae40-c5dd1def9879)
+![Screenshot (6)](https://github.com/73772121165/73772121165/assets/152892974/9e595bc0-12a8-4e6b-8396-bce96babde8f)
 
 # Q5: Deploy the app in Github Pages via Jenkins
