@@ -23,35 +23,37 @@
 
 
 ## 2)Create GitHub account with personal mail ID
-
+![Screenshot (5)](https://github.com/73772121165/73772121165/assets/152892974/3769c387-33f7-4f06-b9f7-79ea0fc73618)
 
 ## 3)Create a remote repo in Github account with the name as register_number
-![VirtualBox_ubuntu23 10 73772121219_07_12_2023_11_44_49](https://github.com/vignesh-73772121219/73772121219_/assets/153163988/3626df88-e146-453a-81ad-484787c069e6)
+![Screenshot (2)](https://github.com/73772121165/73772121165/assets/152892974/490ccc0f-1612-457f-8be3-a6da94133269)
+
 
 ## 4)Create a file with in the format register_number.txt:
-  a. Name:
-  b. Department:
-  c. Year:
-  d. Register Number:
-  e. Area of Interest:
+  ![VirtualBox_73772121165_04_12_2023_22_46_12](https://github.com/73772121165/73772121165/assets/152892974/4eb1b132-b3b0-4a7d-9397-f47b76795afb)
 
-![VirtualBox_ubuntu23 10 73772121219_07_12_2023_12_02_10](https://github.com/vignesh-73772121219/73772121219_/assets/153163988/e8a7a933-d25c-4328-9708-d6b976559017)
 ## 5)Add the file to the staging area.
-![VirtualBox_ubuntu23 10 73772121219_07_12_2023_12_43_58](https://github.com/vignesh-73772121219/73772121219_/assets/153163988/bb63f97d-b305-4988-bd6a-7ae6c5c9efc2)
+![VirtualBox_73772121165_04_12_2023_22_48_58](https://github.com/73772121165/73772121165/assets/152892974/ae4728d6-7b46-4230-b0b6-d6f59988e876)
+
 ## 6)Commit the file to the repo
-![VirtualBox_ubuntu23 10 73772121219_07_12_2023_12_44_57](https://github.com/vignesh-73772121219/73772121219_/assets/153163988/f9bf6dc0-5d41-4b93-93ba-cc152136ca13)
+![VirtualBox_73772121165_04_12_2023_22_48_58](https://github.com/73772121165/73772121165/assets/152892974/fea7c8b7-cf18-4127-90e4-9e3463019b54)
 
 ## 7)Push the file to the remote repo
-![VirtualBox_ubuntu23 10 73772121219_07_12_2023_12_44_57](https://github.com/vignesh-73772121219/73772121219_/assets/153163988/5b453809-03db-40ae-a1bf-cf46e2d774a4)
+![VirtualBox_73772121165_06_12_2023_00_31_23](https://github.com/73772121165/73772121165/assets/152892974/61848c28-74f8-40b4-903a-ef73205fecb7)
+
+
 # Q3 Jenkins
 ## 1)Download and install Jenkins in the Ubuntu VM
+![jenkins_installation](https://github.com/73772121165/73772121165/assets/152892974/6e8138f3-772e-4ebf-8f63-8164fc2cef43)
 ## 2)Configure Jenkins with the user name of your register number 
+![VirtualBox_73772121165_05_12_2023_22_45_01](https://github.com/73772121165/73772121165/assets/152892974/b6cfa0b0-f94d-46b4-81f2-eaf58914743a)
 ## 3)Create a freestyle project with the name of REGISTER_NUMBER_CI_JOB to display your register number using echo command
-![VirtualBox_ubuntu23 10 73772121219_07_12_2023_15_27_28](https://github.com/vignesh-73772121219/73772121219_/assets/153163988/d1443647-edd5-4abe-9b42-51c30f1e5c4b)
+![VirtualBox_73772121165_05_12_2023_22_42_50](https://github.com/73772121165/73772121165/assets/152892974/e1d76a5e-2903-4658-a6df-14e72245e91a)
+
 # Q4:Create react app
 ## 1)Create a basic react app
-![screen shot( 5627910)](https://github.com/vignesh-73772121219/73772121219_/assets/153163988/c9f73d14-1960-4821-904f-3bc613989dab)
-
+![reactinstallation](https://github.com/73772121165/73772121165/assets/152892974/c577968a-07db-4b2e-9502-443c175362d2)
+![VirtualBox_73772121165_05_12_2023_23_19_07](https://github.com/73772121165/73772121165/assets/152892974/f0977efe-bb28-4aee-ae84-c55f5ecd6add)
 
 ## 2)Edit the app to display the below mentioned details: 
 a. Name:
@@ -59,10 +61,12 @@ b. Department:
 c. Year:
 d. Register Number:
 e. Area of Interest:
-![VirtualBox_ubuntu23 10 73772121219_07_12_2023_12_02_10](https://github.com/vignesh-73772121219/73772121219_/assets/153163988/8b94d804-36fd-4e95-b381-d2f3eeda7008)
+![reactedit](https://github.com/73772121165/73772121165/assets/152892974/4b6da69e-d665-41f3-95e4-6d247bee7452)
+
 ## 3)Test the app locally 
-![VirtualBox_ubuntu23 10 73772121219_07_12_2023_23_38_16](https://github.com/vignesh-73772121219/73772121219_/assets/153163988/5e5d3e7b-c50d-43a8-9cb3-47fa89ce0aa7)
+![VirtualBox_73772121165_06_12_2023_00_01_13](https://github.com/73772121165/73772121165/assets/152892974/1f6078f8-5476-4a05-a56f-bdf7d3491eb7)
 
 ## 4)Deploy the same app in Github Pages
-![VirtualBox_ubuntu23 10 73772121219_08_12_2023_00_50_07](https://github.com/vignesh-73772121219/73772121219_/assets/153163988/efcea229-2ba7-4e3e-a0e1-d32d186e3242)
+![VirtualBox_73772121165_07_12_2023_02_10_40](https://github.com/73772121165/73772121165/assets/152892974/27977ee5-5297-4540-ae40-c5dd1def9879)
+
 # Q5: Deploy the app in Github Pages via Jenkins
