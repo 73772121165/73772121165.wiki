@@ -70,3 +70,5 @@ e. Area of Interest:
 ![Screenshot (6)](https://github.com/73772121165/73772121165/assets/152892974/9e595bc0-12a8-4e6b-8396-bce96babde8f)
 
 # Q5: Deploy the app in Github Pages via Jenkins
+![jenkins_integration](https://github.com/73772121165/73772121165/assets/152892974/c7faf10b-121f-47f0-a3bb-e0bb6f24380f)
+
