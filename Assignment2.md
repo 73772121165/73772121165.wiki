@@ -31,11 +31,16 @@ c. Push the new image to the dockerhub
 ![promotheus_installation](https://github.com/73772121165/73772121165/assets/152892974/fdbeb314-3108-4c89-ba9a-f21a9408b1b3)
 
 ## 2. Configure Prometheus to scrape basic metrics from the machine itself. 
+![VirtualBox_73772121165_08_12_2023_03_13_38](https://github.com/73772121165/73772121165/assets/152892974/078353da-d36f-494c-b6f5-4fb03424d9b6)
 
 ## 3. Confirm that Prometheus is up and running by accessing its web interface 
+![VirtualBox_73772121165_08_12_2023_03_13_38](https://github.com/73772121165/73772121165/assets/152892974/44e787a6-32e5-4efa-bb23-3136e6dd92ec)
+
 ## 4. Check the "Targets" page to ensure that Prometheus is successfully scraping metrics.
 # Q4: Grafana 
 ## 1. Download and install Grafana in the Ubuntu VM 
+![gitinstallation](https://github.com/73772121165/73772121165/assets/152892974/6ddd9498-2ace-40e4-9b2a-9d81cf7cca67)
 ## 2. Configure Prometheus as a data source in Grafana. 
+![grafana_2](https://github.com/73772121165/73772121165/assets/152892974/04334046-e0bb-4bc9-a44a-fe6daaecb016)
 ## 3. Create a simple Grafana dashboard that visualizes metrics collected by Prometheus 
-## 4. Document all the steps in GitHub Wiki 
+![grafana_4](https://github.com/73772121165/73772121165/assets/152892974/81a5b6a0-ceeb-4568-b3db-ba8d71ecac55)
