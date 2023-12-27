@@ -25,6 +25,8 @@ b. Tag the alpine image with your register_number
 ![docker_image](https://github.com/73772121165/73772121165/assets/152892974/bb009681-f61e-48eb-9545-efa4996a1073)
 c. Push the new image to the dockerhub
 ![docker_push2](https://github.com/73772121165/73772121165/assets/152892974/c8808fc6-73bb-4320-8de1-382f6d777531)
+![Screenshot (8)](https://github.com/73772121165/73772121165/assets/152892974/cb4e9a07-b1de-486e-a333-543b5d6d391f)
+
 
 # Q3: Prometheus
 ## 1. Download and install Prometheus in the Ubuntu 
