@@ -6,6 +6,8 @@
 a. Create a file named Registration_Number.txt
 b. Create a file named Registration_Number
 ![ansible_2](https://github.com/73772121165/73772121165/assets/152892974/d2e51ec5-8168-405e-999e-bc873af10637)
+![VirtualBox_73772121165_06_12_2023_02_59_41](https://github.com/73772121165/73772121165/assets/152892974/8ba7fa65-c4f8-4430-8325-02c22857eea7)
+
 
 c. Install the package called tree
 ![treeinstallation](https://github.com/73772121165/73772121165/assets/152892974/d55e3a99-8369-42e3-881a-8da00b5654aa)
@@ -33,12 +35,17 @@ c. Push the new image to the dockerhub
 ![promotheus_installation](https://github.com/73772121165/73772121165/assets/152892974/fdbeb314-3108-4c89-ba9a-f21a9408b1b3)
 
 ## 2. Configure Prometheus to scrape basic metrics from the machine itself. 
-![VirtualBox_73772121165_08_12_2023_03_13_38](https://github.com/73772121165/73772121165/assets/152892974/078353da-d36f-494c-b6f5-4fb03424d9b6)
+![promotheus_2](https://github.com/73772121165/73772121165/assets/152892974/6bc35a33-9db7-40b3-885c-1284f2f57c73)
+
 
 ## 3. Confirm that Prometheus is up and running by accessing its web interface 
-![VirtualBox_73772121165_08_12_2023_03_13_38](https://github.com/73772121165/73772121165/assets/152892974/44e787a6-32e5-4efa-bb23-3136e6dd92ec)
+![VirtualBox_73772121165_08_12_2023_03_13_38](https://github.com/73772121165/73772121165/assets/152892974/036c2e7f-fc45-400f-961d-35c4cd29a9e0)
+
 
 ## 4. Check the "Targets" page to ensure that Prometheus is successfully scraping metrics.
+
+![VirtualBox_73772121165_08_12_2023_03_13_38](https://github.com/73772121165/73772121165/assets/152892974/34725edb-dafc-4d83-9676-38c8a483dd33)
+
 # Q4: Grafana 
 ## 1. Download and install Grafana in the Ubuntu VM 
 ![gitinstallation](https://github.com/73772121165/73772121165/assets/152892974/6ddd9498-2ace-40e4-9b2a-9d81cf7cca67)
